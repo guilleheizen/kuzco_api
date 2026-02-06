@@ -1,0 +1,6 @@
+.env
+# .env.production
+.env.staging
+.env.development
+.env.example
+node_modules
