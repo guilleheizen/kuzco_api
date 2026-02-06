@@ -1,6 +1,6 @@
-# Muni API :smirk_cat:
+# Kuzco API :smirk_cat:
 
-Muni project backend
+Kuzco project backend
 
 ## Installation of dependencies
 
